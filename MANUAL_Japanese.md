@@ -1,4 +1,4 @@
-####[はじめに](https://github.com/YCAMInterlab/GRPContractForm/blob/master/README.md) /  [GRPContractForm](https://github.com/YCAMInterlab/GRPContractForm/blob/master/GRPContractForm_Japanese.md) /  [MANUAL](https://github.com/YCAMInterlab/GRPContractForm/blob/master/MANUAL_Japanese.md) /  [ISSUES](https://github.com/YCAMInterlab/GRPContractForm/issues) /  [ENGLISH](https://github.com/YCAMInterlab/GRPContractForm/blob/master/README_ENG.md)
+####[はじめに](http://interlab.ycam.jp/projects/grp-contract-form) /  [GRPContractForm](https://github.com/YCAMInterlab/GRPContractForm/blob/master/GRPContractForm_Japanese.md) /  [MANUAL](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese) /  [ISSUES](https://github.com/YCAMInterlab/GRPContractForm/issues) /  [ENGLISH](http://interlab.ycam.jp/en/projects/grp-contract-form)
 
 ##GRPContractFormマニュアル
   
@@ -767,7 +767,6 @@ YCAMは、あなたの適用される法令に照らして、本テキストの�
 文章と共に表示されている画像は、それぞれ文章とは別個のライセンスに基づく場合があります。
 YCAMは、事前の予告無く、本テキストのほか全部または一部のコンテンツの提供を中止する可能性があります。
 ```
-
 
 
 
