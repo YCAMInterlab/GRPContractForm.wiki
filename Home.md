@@ -1,7 +1,5 @@
 Welcome to the GRPContract wiki!
 
-MANUAL_English  
-https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English  
+<a href = "https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English">MANUAL_English</a>  
 
-日本語マニュアル  
-https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese  
+<a href = "https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese">日本語マニュアル</a>
