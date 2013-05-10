@@ -36,7 +36,7 @@ For more details, please refer to the explanatory notes
 
 ##Chapter summaries
 
-###[Title and Parties Concerned](#%E3%82%BF%E3%82%A4%E3%83%88%E3%83%AB%E3%81%A8%E5%BD%93%E4%BA%8B%E8%80%85-1)
+###[Title and Parties Concerned](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#title-and-parties-concerned-1)
 Contains this contract's title and information on the parties concerned.  
   
 ```
@@ -44,14 +44,14 @@ Title and Parties Concerned
 ```
 
 
-###[Division Ⅰ  General Provisions](#%E7%AC%AC%EF%BC%91%E7%AB%A0--%E7%B7%8F%E5%89%87-1)
+###[Division Ⅰ  General Provisions](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--general-provisions)
 Contains outlines and purposes to be regulated by this contract.  
 
 ```
 Article 1 (Purpose)
 ```
 
-###[Division Ⅱ  Assigned Work](#%E7%AC%AC2%E7%AB%A0%E3%80%80%E6%9C%AC%E4%BB%B6%E6%A5%AD%E5%8B%99-1)
+###[Division Ⅱ  Assigned Work](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--assigned-works)
 Contains information on the work the host assigns to the guest researcher (Article 2), and on the place and period of work (Article 3).  
 While the assigned work is chiefly research and development (Article 4), this chapter contains also items regulating accompanying activities (Articles 5-8).  
 
@@ -66,7 +66,7 @@ Article 7 (Implementation of Exhibitions)
 Article 8 (Creation of Documents)   
 ```
 
-###[Division Ⅲ Attribution of Rights](#第3章%E3%80%80成果物の権利帰属-1)
+###[Division Ⅲ Attribution of Rights](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--attribution-of-rights-1)
 Regulates the handling of rights related to all kinds of products resulting from the respective projects.  
 Regarding results of the joint research and development, the chapter specifies that intellectual property rights shall be shared, and that both the host and the researcher may exercise these rights independently as long as credits are indicated appropriately, whereas ownership of material products shall be attributed to the host (Article 9).    
 The chapter further specifies that copyrights in the host's recorded archives shall be attributed to the host, who may make free use of those rights (Article 10).    
@@ -77,7 +77,7 @@ Article 9 (Attribution of Rights Relating to Development Results)
 Article 10 (Photographs, Video and Audio Recordings)
 ```
 
-###[Division Ⅳ  Publication of Works](#第4章%E3%80%80成果物の公開-1)
+###[Division Ⅳ  Publication of Works](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--publication-of-works)
 Regulates the publication of software and other copyrighted products resulting from the joint research and development. (See also Articles 8/9)  
 
 ```
@@ -85,7 +85,7 @@ Article 11 (Publication of Works, Open-Source Licensing)
 ```
 
 
-###[Division Ⅴ  Other Rights and Obligations](#第5章%E3%80%80その他の権利・義務-1)
+###[Division Ⅴ  Other Rights and Obligations](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--other-rights-and-obligations)
 Specifies obligations on the Host's (Article 12) and the Researcher's side (Article 13). While mainly regulating the payment of commission to the artists/technicians, as well as the coverage of other expenses, accommodation, and the handling of credits and rights, this chapter also contains information on visa application and tax convention procedures for researchers coming from abroad.    
 The chapter further regulates warranty issues regarding intellectual property (Article 14), the use of software etc. of a third party (Article 15), and support and maintenance after the end of the period of stay (Article 16).  
 
@@ -97,7 +97,7 @@ Article 15 (Use of Software etc. of a Third Party)
 Article 16 (Maintenance) 
 ```
 
-###[Division Ⅵ  General Terms](#第6章%E3%80%80一般条項-1)
+###[Division Ⅵ  General Terms](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--general-terms)
 This chapter regulates general issues related to the joint research and development contract. It further contains provisions regarding the prohibition of re-commission (Article 17), confidentiality (Article 18), measures to be taken if the agreement cannot be fulfilled due to reasons beyond the control of the host and/or researcher (Article 19), the payment of redemption to the researcher if the host is forced to discontinue the project (Article 20), cancellation (Article 21), damage compensation (Article 22), etc.  
 
 ```
@@ -766,5 +766,4 @@ This text permits alteration or reuse based on the Creative Commons Attribution-
 The use of images accompanying the text may be based on license agreements separate from the respective text licenses.  
 YCAM may discontinue the publication of all or parts of this text and all other contents without prior notice.
 ```
-
 
