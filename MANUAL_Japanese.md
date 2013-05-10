@@ -38,20 +38,20 @@
 ```
 
 
-###[第1章  総則](#--)
+###[第1章  総則](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#--)
 本契約書で定める事の概略や目的について定めています。
 
 ```
-第１条（目的）
+[第１条（目的）](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#-6)
 ```
 
-###[第2章　本件業務](#%E7%AC%AC2%E7%AB%A0%E3%80%80%E6%9C%AC%E4%BB%B6%E6%A5%AD%E5%8B%99-1)
+###[第2章　本件業務](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#2-1)
 主催者がリサーチャーに業務委託を行うこと(2条)や滞在場所および滞在期間(3条)、その業務内容について定めています。
 業務の主体はリサーチおよび開発(4条)ですが、これにともなって行う事項についても示しています(5-8条)。
 
 
 ```
-第2条（委託）  
+[第2条（委託）]  (https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#2-2)
 第3条（滞在場所・期間）  
 第4条（研究および開発の内容）  
 第5条（ワークショップの制作および実施）  
@@ -759,4 +759,3 @@ YCAMは、あなたの適用される法令に照らして、本テキストの�
 文章と共に表示されている画像は、それぞれ文章とは別個のライセンスに基づく場合があります。
 YCAMは、事前の予告無く、本テキストのほか全部または一部のコンテンツの提供を中止する可能性があります。
 ```
-
