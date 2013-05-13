@@ -739,7 +739,7 @@ c　リサーチャーは、前aおよびbに定める輸送費用をリサー�
 立案・作成: YCAM InterLab<br />
 監修: 水野 祐(クリエイティブ・コモンズ・ジャパン、弁護士)<br />
 協力: ドミニク・チェン(クリエイティブ・コモンズ・ジャパン)<br /></a>
-GRP Contract Formは<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">クリエイティブ・コモンズ表示−継承 3.0 非移植 ライセンス</a>で公開されています。<br />
+このマニュアルは<a rel="license" href="http://creativecommons.org/licenses/by-sa/3.0/">クリエイティブ・コモンズ表示−継承 3.0 非移植 ライセンス</a>で公開されています。<br />
 
 
 
