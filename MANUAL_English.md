@@ -86,7 +86,7 @@ Article 11 (Publication of Works, Open-Source Licensing)
 
 
 ###[Division Ⅴ  Other Rights and Obligations](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--other-rights-and-obligations)
-Specifies obligations on the Host's (Article 12) and the Researcher's side (Article 13). While mainly regulating the payment of commission to the artists/technicians, as well as the coverage of other expenses, accommodation, and the handling of credits and rights, this chapter also contains information on visa application and tax convention procedures for researchers coming from abroad.    
+Specifies obligations on the Host's (Article 12) and the Researcher's side (Article 13). While mainly regulating the payment of commission to the artists/technologists, as well as the coverage of other expenses, accommodation, and the handling of credits and rights, this chapter also contains information on visa application and tax convention procedures for researchers coming from abroad.    
 The chapter further regulates warranty issues regarding intellectual property (Article 14), the use of software etc. of a third party (Article 15), and support and maintenance after the end of the period of stay (Article 16).  
 
 ```
