@@ -316,7 +316,7 @@ The same applies also to hardware created as material by-product of the producti
    
 Problems like the above are circumvented even without this provision regarding the actual publication of products under open licenses. (See also Article 11) After the end of the project, the Researcher is free to use the published codes in keeping with the license agreement. This clause specifies that new problems will not occur.  
 Law includes provisions that cannot be altered by way of an agreement. In the case of dissent, provisions of law supersede those specified in an agreement. This clause specifies that the provisions of law prevail in cases where law does not permit the independent exercise of rights.
-Data may be used independently.  
+Data that don't involve copyrights may be used independently.  
 
 *The borderline between creations that involve copyrights, and data that don't, is vague. Meanwhile, also data without internationally recognized copyrights are being published under Creative Commons licenses. At present, this point is not regulated by law, but it is expected to be sorted out in the future.*
 
