@@ -527,9 +527,9 @@ The Researcher shall provide the Host with materials such as profile, photograph
   
 (6) As a matter of course, while staying in the country in which the Joint Research Facility is located, the Researcher obeys that country's laws and the Joint Research Facility's regulations. The Researcher shall assume responsibility for any trouble that occurs due to non-obeyance of these rules.  
  
-*(Addition) If the Host wishes to know beforehand when the Researcher publishes or enters results in a competition, the following clause shall be added.*
+*(Addition) If the Host wishes to know beforehand when the Researcher publishes or enters results in a competition, the following clause shall be added here.*
 
-*"(8) When publishing or entering results in a competition, the Researcher shall notify the Host about this beforehand."*
+*"(7) When publishing or entering results in a competition, the Researcher shall notify the Host about this beforehand."*
 
 
 ####Article 14 (Warranty)   
