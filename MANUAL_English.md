@@ -457,7 +457,7 @@ Along with his/her own invoice, the Researcher must submit a copy of the respect
 For domestic researchers, Clause (6) is to be deleted.
 ```
 
-(7) This clause regulates credits and other indications related to the products resulting from the respective project. The Host shall indicate for all products that these are results of joint research and development with the Joint Research Facility. This must be done continuously into the future. The use of products includes entries in competitions for example. Details of such credits are to be discussed and determined separately.  
+(7) This clause regulates credits and other indications related to the products resulting from the respective project. The Host shall indicate for all products that these are results of joint research and development with the researcher at the Joint Research Facility. This must be done continuously into the future. The use of products includes entries in competitions for example. Details of such credits are to be discussed and determined separately.  
 The correct indication of credits is helpful in communicating the products' origins and backgrounds to the user, and enables the Host and the Researcher to follow their repercussions. In addition, credits also have a promotional effect.  
   
   
