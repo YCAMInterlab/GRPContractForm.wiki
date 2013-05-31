@@ -157,8 +157,8 @@ Article 30 (Language of Priority)
 > 【________________】  
   
   
-The contract's title and parties concerned are to be indicated here.   
-Please specify the parties concerned, that is to say the Host and the Researcher.   
+The contract's title and parties concerned are to be indicated here.  
+Please specify the parties concerned, i.e. the Host and the Researcher.   
 
 
 
