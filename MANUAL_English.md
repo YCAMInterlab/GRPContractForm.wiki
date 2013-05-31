@@ -572,12 +572,11 @@ This article specifies details related to support and maintenance after the peri
 2,3 It may happen that software cannot be developed or doesn't run due to updates of operating systems or development environments. In such cases, the Researcher shall make updated software available that runs on new operating systems or development environments. This provision applies for OS and development environment upgrades made within one year after the period of the Researcher's stay. 
 
 4 In the event of a termination of manufacture of parts used for the developed hardware, which renders the production of hardware impossible, the Researcher shall update the hardware using the respective substitute part(s). In other words, the Researcher shall re-design and rebuild equally functioning hardware, and make the updated hardware accessible to the public after verifying its operation. This provision applies for parts the manufacture of which has been discontinued within one year after the period of the Researcher's stay. Regarding the purchase of substitute parts, the Host shall give prior consent, and cover the costs of these parts. 
- 
-Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or rockets for example, arrangements will have to be made. 
- 
 
+Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or large rockets for example, prior agreement on a budget between the Host and the Researcher will have to be made.
 
-
+(old ver)
+(Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or rockets for example, arrangements will have to be made. )
 
 
 ###Division Ⅵ GENERAL TERMS 
