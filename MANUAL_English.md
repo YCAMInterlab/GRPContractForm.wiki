@@ -511,8 +511,13 @@ After receipt of a certificate of eligibility from the Host, the Researcher shal
 For domestic researchers, Clause (3) is to be deleted.
 ```
 
-(4) If a tax convention exists between the country where the Joint Research Facility is located, and the country in which the Researcher pays taxes, and procedures are done properly, taxes (such as income taxes) don't need to be paid. In order to receive an exemption, the Researcher has to prepare the necessary documents (varying by country) and send these to the Host. This shall be done at least one month before entering the respective country. In case there is no tax convention with the country in which the Researcher pays taxes, this clause mey be deleted.    
+(4) If a tax convention exists between the country in which the Host pays taxes, and the country in which the Researcher pays taxes, and procedures are done properly, taxes (such as income taxes) don't need to be paid. In order to receive an exemption, the Researcher has to prepare the necessary documents (varying by country) and send these to the Host. This shall be done at least one month before entering the respective country. In case there is no tax convention with the country in which the Researcher pays taxes, this clause mey be deleted.    
 If there is a tax convention with the country in which the Researcher pays taxes, this clause may be formulated in rather concrete terms according to the respective country.  
+
+(old)  
+((4) If a tax convention exists between the country where the Joint Research Facility is located, and the country in which the Researcher pays taxes, and procedures are done properly, taxes (such as income taxes) don't need to be paid. In order to receive an exemption, the Researcher has to prepare the necessary documents (varying by country) and send these to the Host. This shall be done at least one month before entering the respective country. In case there is no tax convention with the country in which the Researcher pays taxes, this clause mey be deleted.    
+If there is a tax convention with the country in which the Researcher pays taxes, this clause may be formulated in rather concrete terms according to the respective country.  )  
+
 
 *In the case of the USA:*
 
@@ -575,8 +580,8 @@ This article specifies details related to support and maintenance after the peri
 
 Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or large rockets for example, a prior agreement on a budget between the Host and the Researcher will have to be made.
 
-(old ver)
-(Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or rockets for example, arrangements will have to be made. )
+(old)  
+(Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or rockets for example, arrangements will have to be made. )  
 
 
 ###Division Ⅵ GENERAL TERMS 
@@ -649,7 +654,17 @@ If the Researcher acts against this agreement by canceling one-sidedly, this wil
 > 22.2 When execution of the Work becomes impossible due to the Host's negligence, the Host shall compensate the Researcher by paying the full Commission as defined in Article 12, but deducting all expenses the termination of the Work renders unnecessary to incur.  
  
 This article contains regulations concerning compensation in the case of damage. When a breach of contract by the Researcher causes damage on the Host's side, the Researcher shall compensate for that damage. Such costs include legal fees.  
-In addition, the article regulates compensation in the event that execution of the work becomes impossible due to the Host's negligence – for example if a budget cannot be secured due to a procedural error. In such case, the Researcher does not have to pay for business operations that would normally have to be paid. If such error occurs at the preparation stage prior to the Researcher's stay, for example, this will include costs involved in the creation of documents related to insurance and visa applications. The Host shall compensate the Researcher by deducting such expenses (that the Researcher was originally supposed to spend) from the commission.    
+In addition, the article regulates compensation in the event that execution of the work becomes impossible due to the Host's negligence – for example if a budget cannot be secured due to a procedural error. In such case, the Researcher does not have to pay for business operations that would normally have to be paid. If such error occurs at the preparation stage prior to the Researcher's stay, for example, this will include insurance cost or costs involved in the creation of documents related to visa applications. The Host shall compensate the Researcher by deducting such expenses (that the Researcher was originally supposed to spend) from the commission.
+
+
+(old)  
+(This article contains regulations concerning compensation in the case of damage. When a breach of contract by the Researcher causes damage on the Host's side, the Researcher shall compensate for that damage. Such costs include legal fees.  
+In addition, the article regulates compensation in the event that execution of the work becomes impossible due to the Host's negligence – for example if a budget cannot be secured due to a procedural error. In such case, the Researcher does not have to pay for business operations that would normally have to be paid. If such error occurs at the preparation stage prior to the Researcher's stay, for example, this will include costs involved in the creation of documents related to insurance and visa applications. The Host shall compensate the Researcher by deducting such expenses (that the Researcher was originally supposed to spend) from the commission.    )  
+
+
+
+
+
 
 
 ####Article 23 (Responsibility) 
