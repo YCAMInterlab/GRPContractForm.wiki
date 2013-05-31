@@ -514,11 +514,6 @@ For domestic researchers, Clause (3) is to be deleted.
 (4) If a tax convention exists between the country in which the Host pays taxes, and the country in which the Researcher pays taxes, and procedures are done properly, taxes (such as income taxes) don't need to be paid. In order to receive an exemption, the Researcher has to prepare the necessary documents (varying by country) and send these to the Host. This shall be done at least one month before entering the respective country. In case there is no tax convention with the country in which the Researcher pays taxes, this clause mey be deleted.    
 If there is a tax convention with the country in which the Researcher pays taxes, this clause may be formulated in rather concrete terms according to the respective country.  
 
-(old)  
-((4) If a tax convention exists between the country where the Joint Research Facility is located, and the country in which the Researcher pays taxes, and procedures are done properly, taxes (such as income taxes) don't need to be paid. In order to receive an exemption, the Researcher has to prepare the necessary documents (varying by country) and send these to the Host. This shall be done at least one month before entering the respective country. In case there is no tax convention with the country in which the Researcher pays taxes, this clause mey be deleted.    
-If there is a tax convention with the country in which the Researcher pays taxes, this clause may be formulated in rather concrete terms according to the respective country.  )  
-
-
 *In the case of the USA:*
 
 *"The Researcher shall provide the Host with data or documents required for tax exemption procedures. The Researcher shall apply to the IRS for a "Form 8802" in order to obtain a "Form 6166", and fill out “Form7” (Appilication Form For Income Tax Convention) and “Form17” (Attachment Form For Limitation On Benefits Article). After obtaining a "Form 6166", the Researcher shall send it together with “Form7” and “Form17” to the Host at least one month prior to the Researcher's entrance into Japan."*
@@ -578,10 +573,8 @@ This article specifies details related to support and maintenance after the peri
 
 4 In the event of a termination of manufacture of parts used for the developed hardware, which renders the production of hardware impossible, the Researcher shall update the hardware using the respective substitute part(s). In other words, the Researcher shall re-design and rebuild equally functioning hardware, and make the updated hardware accessible to the public after verifying its operation. This provision applies for parts the manufacture of which has been discontinued within one year after the period of the Researcher's stay. Regarding the purchase of substitute parts, the Host shall give prior consent, and cover the costs of these parts. 
 
-Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or large rockets for example, a prior agreement on a budget between the Host and the Researcher will have to be made.
+Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or large rockets for example, a prior agreement on budget between the Host and the Researcher will have to be made.
 
-(old)  
-(Parts could include such small, inexpensive articles as Arduino for example. In case the re-design and rebuilding of hardware involves large costs comparable with the production of automobiles or rockets for example, arrangements will have to be made. )  
 
 
 ###Division Ⅵ GENERAL TERMS 
@@ -655,16 +648,6 @@ If the Researcher acts against this agreement by canceling one-sidedly, this wil
  
 This article contains regulations concerning compensation in the case of damage. When a breach of contract by the Researcher causes damage on the Host's side, the Researcher shall compensate for that damage. Such costs include legal fees.  
 In addition, the article regulates compensation in the event that execution of the work becomes impossible due to the Host's negligence – for example if a budget cannot be secured due to a procedural error. In such case, the Researcher does not have to pay for business operations that would normally have to be paid. If such error occurs at the preparation stage prior to the Researcher's stay, for example, this will include insurance cost or costs involved in the creation of documents related to visa applications. The Host shall compensate the Researcher by deducting such expenses (that the Researcher was originally supposed to spend) from the commission.
-
-
-(old)  
-(This article contains regulations concerning compensation in the case of damage. When a breach of contract by the Researcher causes damage on the Host's side, the Researcher shall compensate for that damage. Such costs include legal fees.  
-In addition, the article regulates compensation in the event that execution of the work becomes impossible due to the Host's negligence – for example if a budget cannot be secured due to a procedural error. In such case, the Researcher does not have to pay for business operations that would normally have to be paid. If such error occurs at the preparation stage prior to the Researcher's stay, for example, this will include costs involved in the creation of documents related to insurance and visa applications. The Host shall compensate the Researcher by deducting such expenses (that the Researcher was originally supposed to spend) from the commission.    )  
-
-
-
-
-
 
 
 ####Article 23 (Responsibility) 
