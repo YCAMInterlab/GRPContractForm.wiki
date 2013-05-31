@@ -639,7 +639,7 @@ This article specifies how to handle a situation in which the Host decides to di
 >(5) In addition, when assets, trust, or solvency included a serious change  
 
 In the event of a breach of contract or illegal action by either the Host or the Researcher, the respective other party may nullify this contract if obligations are not executed within one week after demanding fulfillment. This also applies in the case of bankruptcy for example.  
-Liquidation here refers to the dissolution of foundations or other corporate institutions. In the event of a dissolution of a non-juridical organization, this situation may only be referred to as "dissolution".
+Liquidation here refers to the dissolution of foundations or other corporate institutions.  
 If the Researcher acts against this agreement by canceling one-sidedly, this will be subject to nullification. Furthermore, it may involve the payment of damage compensation (see Article 22).   
 
 
