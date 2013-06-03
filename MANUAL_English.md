@@ -238,7 +238,7 @@ This article sets forth that the Researcher produces, plans and implements works
 ####Article 6 (Implementation of Lectures) 
 > As part of the Work, the Researcher shall give lectures. Details including contents, location and frequency shall be discussed and determined separately between the Host and the Researcher. 
   
-This article sets forth that the Researcher gives lectures related to the respective project. If no lecture is given, this article is to be deleted, in which case items in Article 2.1 need to be modified as well.
+This article sets forth that the Researcher gives lectures related to the respective project. If no lecture is given, this article is to be deleted, in which case items in Article 2(1) need to be modified as well.
   
   
 
@@ -246,7 +246,7 @@ This article sets forth that the Researcher gives lectures related to the respec
 
 > As part of the Work, the Researcher shall implement exhibitions. Details including contents, location and frequency shall be discussed and determined separately between the Host and the Researcher.
   
-This article sets forth that the Researcher holds exhibitions related to the respective project. If no exhibition is held, this article is to be deleted, in which case items in Article 2.1 need to be modified as well.
+This article sets forth that the Researcher holds exhibitions related to the respective project. If no exhibition is held, this article is to be deleted, in which case items in Article 2(1) need to be modified as well.
   
 
 ####Article 8 (Creation of Documents)
