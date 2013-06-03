@@ -23,7 +23,7 @@ For example, as the form assumes the invitation of guest researchers from abroad
 Article 12.1 Commission a) [modify] / 12.3 Transportation Costs [modify] / 12.6 Visa Application [delete]  
 Article 13.1 b) [delete] / 13.3 Cooperation for Visa Application [delete] / 13.4 Tax Exemption Procedures [delete]  
 ```
-For more details, please refer to the explanatory notes     
+For more details, please refer to the explanatory notes.     
   
 
 
@@ -78,7 +78,7 @@ Article 10 (Photographs, Video and Audio Recordings)
 ```
 
 ###[Division Ⅳ  Publication of Works](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_English#division--publication-of-works)
-Regulates the publication of software and other copyrighted products resulting from the joint research and development. (See also Articles 8/9)  
+Regulates the publication of software and other copyrighted products resulting from the joint research and development.  
 
 ```
 Article 11 (Publication of Works, Open-Source Licensing)
@@ -231,7 +231,7 @@ Products resulting from this activity are published under open license. (See als
 > 
 > 5.2 The Researcher shall carry out the workshops produced according to the preceding clause during the Period of Stay set forth in Article 2.2. Details such as workshop locations and frequency shall be discussed and determined separately between the Host and the Researcher.  
 
-This article sets forth that the Researcher produces, plans and implements workshops related to the respective project. If no workshop is implemented, this article is to be deleted, in which case items in Article 2.1 need to be modified as well.
+This article sets forth that the Researcher produces, plans and implements workshops related to the respective project. If no workshop is implemented, this article is to be deleted, in which case items in Article 2(1) need to be modified as well.
   
   
 
@@ -705,7 +705,8 @@ This article specifies the court at which eventual conflict between the Host and
 > This Agreement is written in both [language of the country where the Joint Research Facility is located] and English languages, however in the event that differences arise in its interpretation, the Host and the Researcher agree to refer to the [language of the country where the Joint Researcher Facility is located / English] interpretation. 
 
 
-If the contract is written in multiple languages, and provisions are interpreted differently depending on the language, the parties concerned will have to decide beforehand which version they give priority.
+If the contract is written in multiple languages, and provisions are interpreted differently depending on the language, the parties concerned will have to decide beforehand which version they give priority.  
+
 For example, if the contract is written in Japanese and English, and the Japanese version is to be given priority, the regulation shall be as follows.
 
 *"While the agreement is written in Japanese and English languages, both the Host and the Researcher agree to refer to the Japanese interpretation whenever differences arise in its interpretation."*
