@@ -14,7 +14,7 @@
 
 ##Usage  
 
-Parts in brackets ([]) are to be adapted to each specific contract. Furthermore, as this contract is merely a basic model, other items may require modifications/arrangements to fit the respective project.    
+GRPContractForm is a contract form created with the aim to define creative and open collaboration frameworks. Parts in brackets ([]) are to be adapted to each specific contract. Furthermore, as this contract is merely a basic model, other items may require modifications/arrangements to fit the respective project.    
 For example, as the form assumes the invitation of guest researchers from abroad, contents will have to be modified for projects on a domestic level. Concrete items to be modified are as follows in this case.
 
 
