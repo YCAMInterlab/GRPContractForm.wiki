@@ -120,6 +120,126 @@ GRPContractFormは、クリエイティブでオープンな恊働の枠組み(=
 
 ###タイトルと当事者
 
+
+
+
+
+
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:155.5pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:184.3pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes'>
+  <td width=124 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>タイトルと当事者</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=124 valign=top style='width:124.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>契約主体</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=156 valign=top style='width:155.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者とリサーチャー</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=184 valign=top style='width:184.3pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>想定する契約主体</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>)</span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>:</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>クリエイションを行う組織、たとえばアートセンター</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:14.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>リサーチャー</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>:</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>エンジニア・アーティスト</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+
 >  
 >####共同研究開発契約書  
 >
@@ -164,6 +284,103 @@ GRPContractFormは、クリエイティブでオープンな恊働の枠組み(=
 
 ###第１章  総則
 
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:155.5pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:184.3pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes'>
+  <td width=124 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>1</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>総則</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=124 valign=top style='width:124.0pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>契約の目的</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=156 valign=top style='width:155.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>成果物を公開し、広く人類の共有財産とすることで、もって文化の発展に寄与すること</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=184 valign=top style='width:184.3pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+
+
+
 ####第１条（目的）
 
 >  
@@ -175,6 +392,336 @@ GRPContractFormは、クリエイティブでオープンな恊働の枠組み(=
   
 
 ###第2章　本件業務
+
+
+
+
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:130.65pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:148.85pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:184.3pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=124 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>2</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>本件業務</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=131 valign=top style='width:130.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>業務の形式</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=149 valign=top style='width:148.85pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>共同研究開発の委託</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=184 valign=top style='width:184.3pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=124 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=131 valign=top style='width:130.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>業務内容</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=149 valign=top style='width:148.85pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  
+  
+  
+  
+    <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>a 主催者が指定した場所における主催者との共同研究および開発</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>b ワークショップの制作および実施</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>c aにおける成果物のオープンソース・ライセンスの下での公開</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  
+    <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>d 講演の実施</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>e 展示の実施</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>f aおよびbにおけるドキュメントの作成</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  
+      <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>g ソフトウェアおよびハードウェアの保守</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>h その他a～gに関連する業務</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+
+  
+  
+  
+  
+  
+  
+  </td>
+  <td width=184 valign=top style='width:184.3pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・必要に応じて追加・削除</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・ドキュメントは、リサーチャーはプロジェクト終了後もライセンスの範囲内で自由に利用できる</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・詳細は別途協議</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td width=124 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=131 valign=top style='width:130.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>作業期間・スケジュール</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=149 valign=top style='width:148.85pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>プロジェクト毎に定める</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=184 valign=top style='width:184.3pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・別途協議</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4'>
+  <td width=124 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=131 valign=top style='width:130.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>滞在場所・期間</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=149 valign=top style='width:148.85pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>プロジェクト毎に定める</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=184 valign=top style='width:184.3pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes'>
+  <td width=124 valign=top style='width:124.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=131 valign=top style='width:130.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>研究開発の内容</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=149 valign=top style='width:148.85pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>プロジェクト毎に定める</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=184 valign=top style='width:184.3pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</table>
+
 
 ####第2条（委託）  
 
@@ -267,6 +814,338 @@ h その他a～gに関連する業務
 
 ###第3章　成果物の権利帰属
 
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:"Trebuchet MS";
+  mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:121.65pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:148.35pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:184.8pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>3</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>成果物の権利帰属</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>知的財産権の帰属</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>共有</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・成果物一般、ソフトウェア、ハードウェアについて規定</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・必要に応じて追加</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>知的財産権の権利行使</span></b><b><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span></b><b><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>成果物の利用</span></b><b><span lang=EN-US style='font-family:Arial;
+  mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>)</span></b><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>クレジット表記を行えば、それぞれが単独利用可能</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  
+  
+  
+  
+  
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・クレジットについては後述</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・デッドロック(意見対立による死蔵状態)を回避する効果がある</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・オープン化した場合はそもそも単独行使可能だが、確認・態度表明の為、改めて記述</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  
+    <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・正当な理由が無いとき(強行規定にて単独行使不可の場合を含む)は、単独行使不可</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・権利対象とならないデータについても確認している</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  
+  
+  
+  
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>有体物の所有権の帰属</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・必要に応じて変更</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>有体物の貸与</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者がリサーチャーに有体物を貸し出す場合</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>)</span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>可能な限り無償で貸与</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・輸送・保険などの費用はリサーチャー負担</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>アーカイブの扱い</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>映像など</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>)</span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>一般的な規定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  
+  
+    <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・主催者が記録した映像などのアーカイブの権利は主催者が有する</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  
+      <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・リサーチャーは無償でアーカイブの提供を求めることができる</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  
+  
+  
+  </td>
+ </tr>
+</table>
+
+
 ####第9条（成果物に関する権利の帰属）  
 
 >  
@@ -348,6 +1227,247 @@ c 前bに定める事項につき、どちらに帰属していたか不明の�
 
 ###第4章　成果物の公開
 
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:121.65pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:148.35pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:184.8pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>4</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>成果物の公開</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>公開</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者または主催者が指定する者が公開できる</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・主催者が指定する者としたのは、補助金出資機関なども公開できるようにするため</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・ストリーミングも含む</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・詳細は別途協議</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>ライセンス</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>ソフトウェア</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>:</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>オープンソース・ライセンス</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>ソフトウェア以外</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>:CC</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>ライセンス</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・詳細は別途協議</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>ライセンス指針を参照</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-ascii-font-family:
+  Arial;mso-hansi-font-family:Arial;mso-bidi-font-family:Arial;mso-font-kerning:
+  0pt'>のこと</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>) <o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(GPL</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>感染性や</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>CC</span><span style='font-family:
+  "ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>ライセンスの</span><span lang=EN-US style='font-family:Arial;
+  mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>SA</span><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>規定に注意</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>)</span><span lang=EN-US style='font-size:15.0pt;font-family:Arial;
+  mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3;mso-yfti-lastrow:yes'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>リサーチャーによる公開について</span></b><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>明文規定なし</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・必要に応じて規定</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>別途協議によって設定しても良い</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>)</span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・リサーチャーが公開することが決まっている場合は規定する</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+
 ####第11条（公開およびオープンソース・ライセンスの付与） 
 
 >  
@@ -374,6 +1494,317 @@ c 前bに定める事項につき、どちらに帰属していたか不明の�
 
 
 ###第5章　その他の権利・義務
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:120.65pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:147.35pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:185.8pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>5</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>その他の権利・義務</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>主催者の義務</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>)</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>委託料の支払</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=147 valign=top style='width:147.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>リサーチャーが実際に受け取る額</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>税引後</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>)</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;
+  mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>分割支払い</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=186 valign=top style='width:185.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・税引き前の額にするなら変更</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・国外在住のリサーチャーを想定<span lang=EN-US>(</span>国内在住のリサーチャーなら変更<span
+  lang=EN-US>)</span></span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・日当、交通費</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>後記</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(2)a</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>に定める移動費用を除く</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>))</span><span style='font-family:
+  "ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>、ビザ取得費用、保険費用を含む</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・ビザ取得手続のうち主催者所在国</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>日本</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>)</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>で申請する必要がある場合は、当該国の申請費用について主催者が負担</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>移動費用、貨物の輸送費用、宿泊</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=147 valign=top style='width:147.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>輸送費</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>:</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者が必要と認めた場合のみ主催者が負担</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>宿泊</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>:</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>アパート</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>1</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>室提供</span><span lang=EN-US style='font-size:15.0pt;font-family:Arial;
+  mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=186 valign=top style='width:185.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  12.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>機材提供・サポート</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=147 valign=top style='width:147.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>合理的かつ可能な範囲</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=186 valign=top style='width:185.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4;mso-yfti-lastrow:yes'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>クレジット表記</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=147 valign=top style='width:147.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>一切の成果について、リサーチャーと共同研究機関が共同で制作した事を示すクレジットを表記</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=186 valign=top style='width:185.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・コンペへの応募の際も含む</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・具体的な表記は別途協議</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・プロジェクト終了後も表記する</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+
 
 ####第12条（主催者の義務）  
 
@@ -453,6 +1884,426 @@ c　リサーチャーは、前aおよびbに定める輸送費用をリサー�
 (7) 成果物についての表記、つまりクレジットについて定めています。主催者は、本プロジェクトの一切の成果について、リサーチャーと共同研究機関が共同で制作した事を示すクレジットを表記します。これは将来にわたって行わなければなりません。なお、ここでいう利用にはコンペティションへの応募も含まれます。具体的なクレジットの表記については、別途協議して定めます。  
 クレジットを正しく表示する事によって、ユーザはその成果の出所やいきさつを知ることができるようになり、主催者およびリサーチャーは波及の流れを捉えることができるようになります。さらに広報効果にもつながります。  
   
+
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:"Trebuchet MS";
+  mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:120.65pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:148.35pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:184.8pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>5</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>その他の権利・義務</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>リサーチャーの義務</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>)</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第三者の関与を必要とする場合の負担</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>必要な権利処理、対価の支払</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>音源を含む</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>)</span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  12.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>保険加入</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>国外在住リサーチャーの場合保険加入義務</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>リサーチャーが支払う</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>クレジット表記</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者の義務と同じ</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>ビザ取得手続に対する協力</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>必要手続を行う</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・ビザが不要な場合削除</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>租税免除の手続</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>租税条約の対象の場合は、租税免除の為の手続を行う</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  
+  
+   <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・対象とならない場合は削除してもOK</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・手続内容を記載する(米国版のサンプルあり)</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+
+
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:6'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>広報等に対する協力</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>広報等に必要な資料を提供する</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:7'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>法令等の遵守</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>一般的な規定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:8;mso-yfti-lastrow:yes'>
+  <td width=134 valign=top style='width:134.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=121 valign=top style='width:120.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>その他</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・事前に連絡が欲しいときはその旨を規定<span lang=EN-US>(</span>プロジェクト終了後に成果を利用したりコンペにアプライするときなど<span
+  lang=EN-US>)</span></span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>デフォルトでは規定せず</span><span lang=EN-US style='font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>)</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
   
 ####第13条（リサーチャーの義務）  
 
@@ -521,6 +2372,247 @@ c　リサーチャーは、前aおよびbに定める輸送費用をリサー�
 *“(7)  リサーチャーは、公開およびコンペティションへアプライをする際には、事前にその旨を主催者へ報告する。”*
 
 
+
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:135.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:"Trebuchet MS";
+  mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:119.65pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:150.35pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:182.8pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=135 valign=top style='width:135.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>5</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>その他の権利・義務</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>(</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>保証、第三者のソフトウェア、保守</span><span lang=EN-US style='font-family:Arial;
+  mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>)</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=120 valign=top style='width:119.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>リサーチャーによる保証等</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=150 valign=top style='width:150.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>他者の権利を侵害しないことを保証</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=183 valign=top style='width:182.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・トラブルが発生したときの負担はリサーチャーが負担</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・リサーチャーが成果物にかかる特許を有するときは権利行使しない</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=135 valign=top style='width:135.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=120 valign=top style='width:119.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第三者のソフトウェアの利用</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=150 valign=top style='width:150.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>ソフトウェアの購入については主催者とリサーチャーで協議</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=183 valign=top style='width:182.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3;mso-yfti-lastrow:yes'>
+  <td width=135 valign=top style='width:135.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=120 valign=top style='width:119.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>保守</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=150 valign=top style='width:150.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+
+
+
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>滞在期間終了後</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>1</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>年</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>:</span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>OS</span><span style='font-family:"ヒラギノ角ゴ ProN W3";
+  mso-hansi-font-family:Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>や統合開発環境等のアップデートが行われた場合、ハードウェアの部品などが生産中止になった場合、無償で、成果が稼動するよう対処する<span
+  lang=EN-US><o:p></o:p></span></span></p>
+  
+  
+  
+    <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>滞在期間終了後</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>2</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>年</span><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>:</span><span lang=EN-US style='font-size:15.0pt;
+  font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  lang=EN-US style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'>ソフトウェア、ハードウェアの保守、発展(ユーザグループの活性化を含む)について、無償で、協力する<span
+  lang=EN-US><o:p></o:p></span></span></p>  
+  
+  
+  </td>
+  <td width=183 valign=top style='width:182.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・コンテンツが対象の場合その旨規定</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+
+
 ####第14条（保証等）  
 
 >  
@@ -572,6 +2664,270 @@ c　リサーチャーは、前aおよびbに定める輸送費用をリサー�
 
 
 ###第6章　一般条項
+
+
+
+<table class=MsoNormalTable border=1 cellspacing=0 cellpadding=0
+ style='border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-padding-alt:0mm 5.4pt 0mm 5.4pt'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=150 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  background:#F0F0F0;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:"Trebuchet MS";
+  mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>該当する章</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=200 valign=top style='width:121.65pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>設定対象</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:148.35pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>デフォルトの設定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=300 valign=top style='width:184.8pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F0F0F0;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>備考</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>第</span><span lang=EN-US
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'>6</span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>章</span><span
+  style='font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:
+  0pt'> </span><span style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:
+  Arial;mso-bidi-font-family:"ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>一般条項</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>再委託の禁止、守秘義務、不可抗力、業務の中止、解除、損害賠償、責任、変更、完全なる合意</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:14.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>一般的な規定</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  12.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>契約期間</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者・リサーチャーいずれかの権利義務が続く限り</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・具体的な契約が終わる時期は、保守が終わるとき</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>準拠法</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>日本法</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>管轄</span><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>主催者とリサーチャーが争うことになったときの裁判所を定める</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>・主催者所在地の最寄りの裁判所とするのが一般的</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5;mso-yfti-lastrow:yes'>
+  <td width=133 valign=top style='width:133.0pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+  <td width=122 valign=top style='width:121.65pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><b><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>優先関係</span></b><span lang=EN-US
+  style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:"ヒラギノ角ゴ ProN W3";
+  mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=148 valign=top style='width:148.35pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;line-height:12.0pt;
+  mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:none'><span
+  style='font-family:"ヒラギノ角ゴ ProN W3";mso-hansi-font-family:Arial;mso-bidi-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'>契約書が言語ごとに複数作られる場合に、解釈にズレが生じた場合にどちらの言語の契約書を優先するのかを定める</span><span
+  lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p></o:p></span></p>
+  </td>
+  <td width=185 valign=top style='width:184.8pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:0mm 5.4pt 0mm 5.4pt'>
+  <p class=MsoNormal align=left style='text-align:left;mso-line-height-alt:
+  14.0pt;mso-pagination:widow-orphan;mso-layout-grid-align:none;text-autospace:
+  none'><span lang=EN-US style='font-size:15.0pt;font-family:Arial;mso-fareast-font-family:
+  "ヒラギノ角ゴ ProN W3";mso-font-kerning:0pt'><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+
+
+
 
 ####第17条（再委託の禁止）  
 
