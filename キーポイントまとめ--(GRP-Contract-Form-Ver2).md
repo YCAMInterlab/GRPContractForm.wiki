@@ -1,4 +1,3 @@
-
 <span style='font-size:15.0pt></span>
 
 ##キーポイントまとめ (GRP Contract Form)Ver2
@@ -6,7 +5,7 @@
 ###1.オープン化のポイント
 
 
-<span style='font-size:15.0pt>
+<span style='font-size:10.0pt>
 
 |ポイント|条項|備考|
 |:--|:--|:--|
