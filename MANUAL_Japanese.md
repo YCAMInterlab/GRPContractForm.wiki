@@ -4,8 +4,8 @@
   
   
 [•つかいかた](https://github.com/YCAMInterlab/GRPContractForm/blob/master/MANUAL_Japanese.md#)  
-[•各章の概要](https://github.com/YCAMInterlab/GRPContractForm/blob/master/MANUAL_Japanese.md#-1)  
-[•解説](https://github.com/YCAMInterlab/GRPContractForm/blob/master/MANUAL_Japanese.md#-3)  
+[•各章の概要](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#各章の概要)  
+[•解説](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#解説)  
 
 
 
