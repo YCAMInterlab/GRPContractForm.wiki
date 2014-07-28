@@ -45,7 +45,7 @@
   style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
   "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span></p>
   </td>
-  <td width=351 valign=top style='width:250.5pt;border-top:none;border-left:
+  <td width=401 valign=top style='width:250.5pt;border-top:none;border-left:
   none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
   mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
   padding:5.0pt 5.0pt 5.0pt 5.0pt'>
