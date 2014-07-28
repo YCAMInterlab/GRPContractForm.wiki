@@ -357,7 +357,7 @@
   8.0pt;mso-bidi-font-size:10.0pt'>(</span><span style='font-size:8.0pt;
   mso-bidi-font-size:10.0pt;font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;
   mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
-  mso-hansi-font-family:Arial'>成果物がソフトウェアの場合、</span><span lang=EN-US
+  mso-hansi-font-family:Arial'>成果物がソフトウェアの場合:<br></span><span lang=EN-US
   style='font-size:8.0pt;mso-bidi-font-size:10.0pt'>example</span><span
   style='font-size:8.0pt;mso-bidi-font-size:10.0pt;font-family:"ＭＳ 明朝";
   mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
