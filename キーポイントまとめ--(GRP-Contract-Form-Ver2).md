@@ -1,6 +1,286 @@
 
-
 ###1.オープン化のポイント
+
+
+
+
+<table class=a border=1 cellspacing=0 cellpadding=0 width=468 style='margin-left:
+ 5.0pt;border-collapse:collapse;mso-table-layout-alt:fixed;border:none;
+ mso-border-alt:solid black 1.0pt;mso-yfti-tbllook:1536;mso-padding-alt:0mm 0mm 0mm 0mm;
+ mso-border-insideh:1.0pt solid black;mso-border-insidev:1.0pt solid black'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  background:#F3F3F3;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>ポイント</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F3F3F3;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>条項</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border:solid black 1.0pt;
+  border-left:none;mso-border-left-alt:solid black 1.0pt;background:#F3F3F3;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>備考</span></p>
+  </td>
+ </tr>
+
+ <tr style='mso-yfti-irow:1'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>業務</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>3, 5-8</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:2'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>ドキュメント</span> </p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>9</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>ソフトウェアの場合</span><span lang=EN-US>:</span></p>
+  <p class=normal style='line-height:normal'><span lang=EN-US>[example</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>、</span><span
+  lang=EN-US>readme</span><span style='font-family:"ＭＳ 明朝";mso-ascii-font-family:
+  Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
+  mso-hansi-font-family:Arial'>、マニュアル、説明文などの一切の文書およびデモムービー</span><span
+  lang=EN-US>]</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:3'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>権利</span><span lang=EN-US>(</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>知的財産権</span><span
+  lang=EN-US>)</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>10</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span><span
+  lang=EN-US>1-4,6</span><span style='font-family:"ＭＳ 明朝";mso-ascii-font-family:
+  Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
+  mso-hansi-font-family:Arial'>項</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>共有する</span></p>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>コラボレータが複数のときは、複数のコラボレータと主催者が共有</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:4'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>権利</span><span lang=EN-US>(</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>有体物</span><span
+  lang=EN-US>)</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>10</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span><span
+  lang=EN-US>5</span><span style='font-family:"ＭＳ 明朝";mso-ascii-font-family:
+  Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
+  mso-hansi-font-family:Arial'>項</span><span lang=EN-US>7</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>項</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>主催者が所有</span></p>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>廃棄の前にコラボレータに連絡</span></p>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>レンタル可</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:5'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal><span style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;
+  mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
+  mso-hansi-font-family:Arial'>公開、ライセンス</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>12</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal><span style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;
+  mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
+  mso-hansi-font-family:Arial'>主催者</span><span lang=EN-US>or</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>コラボレータが公開</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:6'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>ガイドライン参照</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>12</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span><span
+  lang=EN-US>5</span><span style='font-family:"ＭＳ 明朝";mso-ascii-font-family:
+  Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
+  mso-hansi-font-family:Arial'>項</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:7'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>クレジット</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>13</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span><span
+  lang=EN-US>(7)14</span><span style='font-family:"ＭＳ 明朝";mso-ascii-font-family:
+  Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;
+  mso-hansi-font-family:Arial'>条</span><span lang=EN-US>(2)</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>共同で制作したことがわかるように</span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:8'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>メンテナンス</span> </p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>17</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>ソフトウェア、ハードウェアのアップデート</span></p>
+  <p class=normal style='line-height:normal'><span lang=EN-US><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:9;mso-yfti-lastrow:yes'>
+  <td width=130 valign=top style='width:129.75pt;border:solid black 1.0pt;
+  border-top:none;mso-border-top-alt:solid black 1.0pt;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
+  mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
+  minor-fareast;mso-hansi-font-family:Arial'>コミュニティサポート</span></p>
+  </td>
+  <td width=88 valign=top style='width:87.75pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US>17</span><span
+  style='font-family:"ＭＳ 明朝";mso-ascii-font-family:Arial;mso-fareast-font-family:
+  "ＭＳ 明朝";mso-fareast-theme-font:minor-fareast;mso-hansi-font-family:Arial'>条</span></p>
+  </td>
+  <td width=251 valign=top style='width:250.5pt;border-top:none;border-left:
+  none;border-bottom:solid black 1.0pt;border-right:solid black 1.0pt;
+  mso-border-top-alt:solid black 1.0pt;mso-border-left-alt:solid black 1.0pt;
+  padding:5.0pt 5.0pt 5.0pt 5.0pt'>
+  <p class=normal style='line-height:normal'><span lang=EN-US><o:p>&nbsp;</o:p></span></p>
+  </td>
+ </tr>
+</table>
 
 
 
