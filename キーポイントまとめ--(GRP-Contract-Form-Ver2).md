@@ -518,7 +518,7 @@
  border:none;mso-border-alt:solid black 1.0pt;mso-yfti-tbllook:1536;mso-padding-alt:
  0mm 0mm 0mm 0mm;mso-border-insideh:1.0pt solid black;mso-border-insidev:1.0pt solid black'>
  <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
-  <td width=130 valign=top style='width:116.25pt;border:solid black 1.0pt;
+  <td width=150 valign=top style='width:116.25pt;border:solid black 1.0pt;
   background:#F3F3F3;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
   <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
   mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
@@ -735,7 +735,7 @@
  border:none;mso-border-alt:solid black 1.0pt;mso-yfti-tbllook:1536;mso-padding-alt:
  0mm 0mm 0mm 0mm;mso-border-insideh:1.0pt solid black;mso-border-insidev:1.0pt solid black'>
  <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
-  <td width=130 valign=top style='width:115.5pt;border:solid black 1.0pt;
+  <td width=150 valign=top style='width:115.5pt;border:solid black 1.0pt;
   background:#F3F3F3;padding:5.0pt 5.0pt 5.0pt 5.0pt'>
   <p class=normal style='line-height:normal'><span style='font-family:"ＭＳ 明朝";
   mso-ascii-font-family:Arial;mso-fareast-font-family:"ＭＳ 明朝";mso-fareast-theme-font:
