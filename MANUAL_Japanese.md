@@ -7,6 +7,9 @@
 [•各章の概要](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#各章の概要)  
 [•解説](https://github.com/YCAMInterlab/GRPContractForm/wiki/MANUAL_Japanese#解説)  
 [•キーポイントまとめ](https://github.com/YCAMInterlab/GRPContractForm/wiki/キーポイントまとめ--(GRP-Contract-Form-Ver2))  
+[•オープン化のガイドライン](https://github.com/YCAMInterlab/GRPContractForm/wiki/オープン化のガイドライン)  
+
+
 
 
 ##つかいかた
